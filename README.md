@@ -20,7 +20,6 @@ I build backend and systems projects in **Python and C++**, native **iOS apps in
 ![SQLite](https://img.shields.io/badge/SQLite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
 
 ---
 
@@ -65,7 +64,7 @@ Responsive, mobile-first website for a housing support organization.
 
 - Accessible UI: ARIA labels, keyboard navigation, cross-browser support
 - Performance work: image compression and asset minification
-- Deployed to **[AWS S3 with a custom domain — confirm this is accurate, or change to GitHub Pages]**
+- Deployed with GitHub Pages
 
 **Live site:** https://zak-sheikh.github.io/2econd-chance-website/
 
@@ -77,7 +76,7 @@ Responsive, mobile-first website for a housing support organization.
 
 - **IT Intern, Higher Ground Academy:** troubleshooting and repairing Windows PCs and iPads, hardware upgrades, Ethernet runs and switch configuration, end-user support.
 - **Freelance Web Developer:** building and deploying client sites, from requirements gathering through hosting and troubleshooting.
-- **Next up:** [one line about what you're building or learning, e.g. a full-stack project with React, Node, and a SQL database]
+- **Next up:** building a full-stack web app with React, Node.js, and a SQL database (auth, REST API, tests, CI, deployed).
 
 ---
 
